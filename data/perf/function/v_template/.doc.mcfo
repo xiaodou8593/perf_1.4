@@ -1,0 +1,6 @@
+#perf:template/.doc.mcfo
+
+# 测试项目的临时对象
+_this: {
+	entity_cnt:<perf_entity_cnt,int,1>
+}
