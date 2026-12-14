@@ -19,3 +19,5 @@ scoreboard players set perf_n int 1000000
 
 tag @e[tag=test_as_entity] remove test_as_entity
 tag @e[tag=math_marker,limit=1] add test_as_entity
+
+data modify storage math:io xyz set value [0.0d,0.0d,0.0d]
